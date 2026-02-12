@@ -15,6 +15,11 @@ body {
 
 .div1 {
   background-color: hsl(263, 55%, 52%);
+  position: relative;
+  background-image: url("images/bg-pattern-quotation.svg");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 16px) 16px;
+  background-size: 80px;
 }
 .div2 {
   background-color: hsl(217, 19%, 35%);
