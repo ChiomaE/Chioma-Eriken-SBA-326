@@ -29,3 +29,9 @@ body {
   background-color: hsl(0, 0%, 100%);
   max-width: 300px;
 }
+
+img {
+  border-radius: 80%;
+  width: 40px;
+  height: 40px;
+}
