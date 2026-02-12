@@ -3,19 +3,21 @@
 }
 
 body {
-  background-color: hsl(0, 0%, 81%);
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  left: 50px;
   font-size: 13px;
 }
 
 .container {
-  width: 1440px;
-  height: 80vh;
-  margin: auto;
-  margin-top: 10vh;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .dropshadow {
-  filter: drop-shadow(10px 10px 20px hsl(0, 0%, 81%));
+  filter: drop-shadow(15px 50px 25px hsl(0, 0%, 81%));
 }
 
 .div1 {
@@ -37,7 +39,7 @@ body {
 }
 .div5 {
   background-color: hsl(0, 0%, 100%);
-  max-width: 300px;
+  max-width: 250px;
 }
 
 img {
