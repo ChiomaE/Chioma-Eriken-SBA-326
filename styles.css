@@ -1,0 +1,10 @@
+.container {
+  width: 1440px;
+  max-height: 85vh;
+  margin: auto;
+  margin-top: 10vh;
+}
+
+.div5 {
+  max-width: 300px;
+}
