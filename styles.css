@@ -1,10 +1,31 @@
+body {
+  background-color: hsl(0, 0%, 81%);
+}
+
 .container {
   width: 1440px;
-  max-height: 85vh;
+  height: 80vh;
   margin: auto;
   margin-top: 10vh;
 }
 
+.dropshadow {
+  filter: drop-shadow(10px 10px 20px hsl(0, 0%, 81%));
+}
+
+.div1 {
+  background-color: hsl(263, 55%, 52%);
+}
+.div2 {
+  background-color: hsl(217, 19%, 35%);
+}
+.div3 {
+  background-color: hsl(0, 0%, 100%);
+}
+.div4 {
+  background-color: hsl(219, 29%, 14%);
+}
 .div5 {
+  background-color: hsl(0, 0%, 100%);
   max-width: 300px;
 }
