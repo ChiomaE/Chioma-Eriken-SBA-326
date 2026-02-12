@@ -1,5 +1,10 @@
+* {
+  font-family: "Barlow Semi Condensed";
+}
+
 body {
   background-color: hsl(0, 0%, 81%);
+  font-size: 13px;
 }
 
 .container {
